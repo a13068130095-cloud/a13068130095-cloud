@@ -94,6 +94,10 @@
   📧 <a href="mailto:a13068130095@gmail.com">a13068130095@gmail.com</a>
 </p>
 
+<p align="center">
+  🗂 <a href="档案/个人档案.md">个人档案</a>（跨 AI 交接用：指令 / 身份 / 职业 / 项目 / 偏好）
+</p>
+
 ---
 
 <div align="center">
