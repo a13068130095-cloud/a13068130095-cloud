@@ -86,12 +86,12 @@
 ## 📫 找到我
 
 <p align="center">
-  <a href="mailto:a13068130095@gmail.com"><img src="https://img.shields.io/badge/Email-联系我-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:190515585@qq.com"><img src="https://img.shields.io/badge/Email-190515585@qq.com-EA4335?style=for-the-badge&logo=tencentqq&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/a13068130095-cloud"><img src="https://img.shields.io/badge/GitHub-a13068130095--cloud-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">
-  📧 <a href="mailto:a13068130095@gmail.com">a13068130095@gmail.com</a>
+  📧 常用邮箱：<a href="mailto:190515585@qq.com">190515585@qq.com</a> ｜ Google：<a href="mailto:a13068130095@gmail.com">a13068130095@gmail.com</a>
 </p>
 
 <p align="center">
